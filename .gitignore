@@ -1,0 +1,6 @@
+build/
+build-*/
+cmake-build-*/
+CMakeLists.txt.user*
+*.pyc
+__pycache__/

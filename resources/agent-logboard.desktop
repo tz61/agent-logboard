@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Agent Logboard
+GenericName=AI Agent Task Board
+GenericName[zh_CN]=AI Agent 任务看板
+Comment=Live task board that AI agents report progress to (MCP + REST)
+Comment[zh_CN]=AI agent 通过 MCP / REST 汇报任务进度的实时看板
+Exec=agent-logboard
+Icon=agent-logboard
+Terminal=false
+Categories=Development;
+Keywords=AI;agent;MCP;task;progress;board;claude;codex;gemini;
+StartupNotify=true
+StartupWMClass=agent-logboard
