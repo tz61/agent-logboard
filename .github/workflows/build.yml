@@ -14,7 +14,7 @@ jobs:
   deb:
     runs-on: ubuntu-22.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Install build dependencies
         run: |
@@ -39,7 +39,7 @@ jobs:
           dpkg-deb -I agent-logboard_*.deb
           dpkg-deb -c agent-logboard_*.deb
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: agent-logboard-deb
           path: build/agent-logboard_*.deb
